@@ -14,3 +14,6 @@ https://medium.com/developers-writing/building-a-desktop-application-with-electr
 
 Testing stuff - could be necessary for validating exercises?
 http://electron.atom.io/docs/v0.37.5/tutorial/using-selenium-and-webdriver/
+
+Cool plugin that allows you to set up Gulp tasks that will automatically restart your electron app on changes, could be good for development:
+https://github.com/Quramy/electron-connect
