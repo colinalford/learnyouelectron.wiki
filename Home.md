@@ -14,5 +14,3 @@ https://medium.com/developers-writing/building-a-desktop-application-with-electr
 
 Testing stuff - could be necessary for validating exercises?
 http://electron.atom.io/docs/v0.37.5/tutorial/using-selenium-and-webdriver/
-
-http://electron.atom.io/docs/v0.37.5/tutorial/using-selenium-and-webdriver/
