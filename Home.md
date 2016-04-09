@@ -11,3 +11,8 @@ https://www.toptal.com/javascript/electron-cross-platform-desktop-apps-easy
 
 Another in-depth tutorial with some useful high-level discussion (and provides example of building a sound machine app):
 https://medium.com/developers-writing/building-a-desktop-application-with-electron-204203eeb658#.xuziixd9n
+
+Testing stuff - could be necessary for validating exercises?
+http://electron.atom.io/docs/v0.37.5/tutorial/using-selenium-and-webdriver/
+
+http://electron.atom.io/docs/v0.37.5/tutorial/using-selenium-and-webdriver/
