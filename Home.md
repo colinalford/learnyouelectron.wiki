@@ -19,3 +19,5 @@ Cool plugin that allows you to set up Gulp tasks that will automatically restart
 https://github.com/Quramy/electron-connect
 
 Video on building Multi Window Electron Desktop Apps - https://www.youtube.com/watch?v=K-H2amwQ_pU
+
+The Electron API Demos - A collection of code showing off specific features of Electron - https://github.com/electron/electron-api-demos
